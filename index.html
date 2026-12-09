@@ -1,0 +1,1402 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="からだ整う整体院 晴。丁寧なカウンセリングと一人ひとりに合わせた施術で、健やかな毎日をサポートします。">
+<title>からだ整う整体院 晴｜東広島の整体院</title>
+
+<style>
+/* =========================
+   基本設定
+========================= */
+:root {
+  --primary: #1A5F7A;
+  --secondary: #2D9596;
+  --mint-light: #E8F5F3;
+  --ice: #F4F7F9;
+  --white: #FFFFFF;
+  --text: #263B46;
+  --muted: #71818A;
+  --border: #E2E9ED;
+  --shadow: 0 12px 35px rgba(26, 95, 122, 0.09);
+  --radius: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.85;
+  letter-spacing: 0.035em;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-bg {
+  background: var(--ice);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.section-heading .en {
+  display: block;
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  font-size: clamp(25px, 3vw, 34px);
+  color: var(--primary);
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.section-heading p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =========================
+   サンプル案内バー
+========================= */
+.sample-bar {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  font-size: 11px;
+  padding: 7px 12px;
+  letter-spacing: 0.08em;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+header {
+  background: rgba(255,255,255,0.97);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.logo-mark {
+  width: 43px;
+  height: 43px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.logo-text strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+}
+
+.logo-text small {
+  font-size: 9px;
+  letter-spacing: 0.17em;
+  color: var(--muted);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-tel {
+  text-align: right;
+}
+
+.header-tel small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.header-tel strong {
+  color: var(--primary);
+  font-size: 19px;
+  letter-spacing: 0.03em;
+}
+
+.header-reserve {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 9px;
+  color: white;
+  background: var(--secondary);
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.header-reserve:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+}
+
+/* =========================
+   ヒーロー
+========================= */
+.hero {
+  padding: 75px 0 85px;
+  background: linear-gradient(120deg, #FFFFFF 45%, #F4F8F9 100%);
+  overflow: hidden;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero-content {
+  padding: 15px 0;
+}
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary);
+  background: var(--mint-light);
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero-label span {
+  width: 7px;
+  height: 7px;
+  background: var(--secondary);
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 3.5vw, 46px);
+  color: var(--primary);
+  line-height: 1.65;
+  font-weight: 800;
+  letter-spacing: 0.045em;
+  margin-bottom: 20px;
+}
+
+.hero h1 em {
+  color: var(--secondary);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.hero-description {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 2.1;
+  margin-bottom: 30px;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.hero-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.025);
+}
+
+.hero-badge b {
+  color: var(--secondary);
+  font-size: 17px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: var(--secondary);
+  color: white;
+  padding: 16px 28px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 7px 18px rgba(45,149,150,0.2);
+  transition: 0.25s;
+}
+
+.btn-primary:hover {
+  background: var(--primary);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 15px 24px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.btn-outline:hover {
+  background: var(--mint-light);
+}
+
+.hero-image {
+  position: relative;
+  height: 490px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.hero-image img {
+  object-position: center;
+}
+
+.hero-image-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(255,255,255,0.94);
+  padding: 12px 19px;
+  border-radius: 10px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   お悩み
+========================= */
+.concerns {
+  padding: 90px 0;
+}
+
+.concern-box {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 35px 45px;
+  box-shadow: var(--shadow);
+}
+
+.concern-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 35px;
+}
+
+.concern-list li {
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.check-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: var(--secondary);
+  background: var(--mint-light);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.concern-message {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 23px;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+/* =========================
+   選ばれる理由
+========================= */
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.reason-card {
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.reason-card:hover {
+  transform: translateY(-5px);
+}
+
+.reason-image {
+  height: 220px;
+  overflow: hidden;
+}
+
+.reason-image img {
+  transition: transform 0.5s;
+}
+
+.reason-card:hover .reason-image img {
+  transform: scale(1.04);
+}
+
+.reason-body {
+  padding: 25px 24px 30px;
+}
+
+.reason-number {
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.reason-body h3 {
+  color: var(--primary);
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 10px 0 12px;
+}
+
+.reason-body p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =========================
+   メッセージ帯
+========================= */
+.message-band {
+  padding: 60px 24px;
+  background: var(--primary);
+  color: white;
+  text-align: center;
+}
+
+.message-band h2 {
+  font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.message-band p {
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+}
+
+/* =========================
+   施術の流れ
+========================= */
+.flow-list {
+  max-width: 850px;
+  margin: auto;
+  position: relative;
+}
+
+.flow-list::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  bottom: 35px;
+  left: 37px;
+  width: 2px;
+  background: #C9E6E3;
+}
+
+.flow-item {
+  display: flex;
+  gap: 30px;
+  position: relative;
+  margin-bottom: 25px;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.flow-number {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--secondary);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.flow-content small {
+  color: var(--secondary);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+}
+
+.flow-content h3 {
+  color: var(--primary);
+  font-size: 17px;
+  margin: 4px 0 7px;
+}
+
+.flow-content p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* =========================
+   料金
+========================= */
+.price-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 850px;
+  margin: auto;
+  align-items: stretch;
+}
+
+.price-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 35px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.price-card.featured {
+  border: 2px solid var(--secondary);
+  position: relative;
+  background: linear-gradient(180deg, #F0FAF8 0%, #FFFFFF 45%);
+}
+
+.price-tag {
+  display: inline-block;
+  padding: 5px 16px;
+  background: var(--secondary);
+  color: white;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+
+.price-card h3 {
+  color: var(--primary);
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.price-old {
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: line-through;
+}
+
+.price-value {
+  color: var(--primary);
+  font-size: 37px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.price-value span {
+  font-size: 15px;
+}
+
+.price-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 12px 0 20px;
+}
+
+.price-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 22px 0;
+}
+
+.price-detail {
+  font-size: 13px;
+  color: var(--text);
+  text-align: left;
+  line-height: 2;
+}
+
+.price-detail li {
+  list-style: none;
+  margin-bottom: 5px;
+}
+
+.price-detail li::before {
+  content: "✓";
+  color: var(--secondary);
+  font-weight: 700;
+  margin-right: 9px;
+}
+
+.price-disclaimer {
+  max-width: 850px;
+  margin: 22px auto 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* =========================
+   店舗情報
+========================= */
+.access-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.access-photo {
+  height: 360px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.info-table th,
+.info-table td {
+  padding: 17px 10px;
+  text-align: left;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.info-table th {
+  width: 110px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.info-table td {
+  color: var(--muted);
+}
+
+.access-note {
+  background: var(--mint-light);
+  padding: 17px 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  color: var(--primary);
+  font-size: 12px;
+}
+
+/* =========================
+   最後のCTA
+========================= */
+.final-cta {
+  padding: 85px 24px;
+  background: linear-gradient(135deg, #E8F5F3, #F4F7F9);
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: clamp(24px, 3vw, 34px);
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+
+.final-cta p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.cta-phone {
+  display: block;
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   フッター
+========================= */
+footer {
+  background: #174C61;
+  color: white;
+  padding: 35px 24px 25px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+footer p {
+  color: rgba(255,255,255,0.7);
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.footer-copy {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 25px;
+  padding-top: 18px;
+  font-size: 10px;
+}
+
+/* =========================
+   スマートフォン
+========================= */
+@media (max-width: 850px) {
+  .section {
+    padding: 75px 0;
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-content {
+    order: 1;
+  }
+
+  .hero-image {
+    order: 2;
+    height: 380px;
+  }
+
+  .hero h1 {
+    font-size: clamp(28px, 6vw, 39px);
+  }
+
+  .reasons {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .reason-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .reason-card:last-child .reason-image {
+    height: 250px;
+  }
+
+  .access-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .access-photo {
+    height: 320px;
+  }
+
+  .header-tel {
+    display: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .header-inner {
+    padding: 11px 16px;
+    gap: 8px;
+  }
+
+  .logo-mark {
+    width: 37px;
+    height: 37px;
+    font-size: 20px;
+  }
+
+  .logo-text strong {
+    font-size: 16px;
+  }
+
+  .logo-text small {
+    font-size: 8px;
+  }
+
+  .header-reserve {
+    padding: 10px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .hero {
+    padding: 42px 0 55px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+    line-height: 1.65;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-image {
+    height: 280px;
+    border-radius: 17px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions a {
+    width: 100%;
+  }
+
+  .hero-badges {
+    gap: 7px;
+  }
+
+  .hero-badge {
+    font-size: 10px;
+    padding: 8px 9px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .concern-box {
+    padding: 25px 19px;
+  }
+
+  .concern-list {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .concern-message {
+    font-size: 15px;
+  }
+
+  .reasons {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .reason-card:last-child {
+    grid-column: auto;
+  }
+
+  .reason-card:last-child .reason-image,
+  .reason-image {
+    height: 210px;
+  }
+
+  .reason-body {
+    padding: 22px;
+  }
+
+  .flow-item {
+    gap: 17px;
+    padding: 20px 17px;
+  }
+
+  .flow-list::before {
+    left: 39px;
+  }
+
+  .flow-content h3 {
+    font-size: 15px;
+  }
+
+  .flow-content p {
+    font-size: 12px;
+  }
+
+  .price-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .price-card {
+    padding: 28px 22px;
+  }
+
+  .access-photo {
+    height: 260px;
+  }
+
+  .info-table th {
+    width: 85px;
+  }
+
+  .info-table th,
+  .info-table td {
+    font-size: 12px;
+    padding: 14px 6px;
+  }
+
+  .cta-phone {
+    font-size: 24px;
+  }
+
+  .final-cta {
+    padding: 65px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- サンプル案内 -->
+<div class="sample-bar">
+  ※こちらはNOVALIS WEB STUDIOの制作サンプル（架空店舗）です
+</div>
+
+<!-- ヘッダー -->
+<header>
+  <div class="header-inner">
+
+    <a href="#top" class="logo">
+      <div class="logo-mark">晴</div>
+      <div class="logo-text">
+        <strong>からだ整う整体院 晴</strong>
+        <small>SEITAIIN HARU</small>
+      </div>
+    </a>
+
+    <div class="header-right">
+      <div class="header-tel">
+        <small>お気軽にお問い合わせください</small>
+        <strong>082-000-0000</strong>
+      </div>
+
+      <a href="#contact" class="header-reserve">
+        WEB予約はこちら →
+      </a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+<!-- ヒーロー -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+
+    <div class="hero-content">
+
+      <div class="hero-label">
+        <span></span>
+        地域に寄り添う整体院
+      </div>
+
+      <h1>
+        毎日をもっと軽やかに。<br>
+        あなたの身体に<br>
+        <em>向き合う整体。</em>
+      </h1>
+
+      <p class="hero-description">
+        身体の不調や日々の疲れを、ひとりで抱えていませんか？<br>
+        丁寧なカウンセリングと、一人ひとりに合わせた施術で、<br>
+        あなたの健やかな毎日をサポートします。
+      </p>
+
+      <div class="hero-badges">
+        <div class="hero-badge">
+          <b>★</b> 口コミ評価 4.9
+        </div>
+        <div class="hero-badge">
+          <b>✓</b> 国家資格保有
+        </div>
+        <div class="hero-badge">
+          <b>◎</b> 丁寧な個別対応
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          初回予約・お問い合わせ →
+        </a>
+        <a href="#price" class="btn-outline">
+          料金を見る
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+      <img src="hero.png" alt="清潔感のある整体院の施術室">
+      <div class="hero-image-caption">
+        心と身体が整う、落ち着いた空間
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- お悩み -->
+<section class="concerns section-bg">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Your Concerns</span>
+      <h2>こんなお悩みありませんか？</h2>
+      <p>毎日の生活の中で、こんなことを感じていませんか？</p>
+    </div>
+
+    <div class="concern-box">
+      <ul class="concern-list">
+        <li><span class="check-icon">✓</span> 肩や首のこりが気になる</li>
+        <li><span class="check-icon">✓</span> 腰まわりに違和感がある</li>
+        <li><span class="check-icon">✓</span> 長時間のデスクワークがつらい</li>
+        <li><span class="check-icon">✓</span> 朝起きたときに身体が重い</li>
+        <li><span class="check-icon">✓</span> 姿勢や身体のバランスが気になる</li>
+        <li><span class="check-icon">✓</span> 日頃の疲れをリフレッシュしたい</li>
+      </ul>
+
+      <div class="concern-message">
+        そのお悩み、まずはお気軽にご相談ください。
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Why Choose Us</span>
+      <h2>当院が選ばれる3つの理由</h2>
+      <p>安心して通っていただける整体院を目指しています。</p>
+    </div>
+
+    <div class="reasons">
+
+      <article class="reason-card">
+        <div class="reason-image">
+          <img src="sub1.png" alt="丁寧なカウンセリングの様子">
+        </div>
+        <div class="reason-body">
+          <span class="reason-number">REASON 01</span>
+          <h3>一人ひとりに寄り添う<br>丁寧なカウンセリング</h3>
+          <p>
+            お身体の状態や生活習慣、お悩みを丁寧にお伺いします。
+            不安や疑問にも分かりやすくお答えし、納得いただける施術を大切にしています。
+          </p>
+        </div>
+      </article>
+
+      <article class="reason-card">
+        <div class="reason-image">
+          <img src="sub2.png" alt="落ち着いた空間での施術イメージ">
+        </div>
+        <div class="reason-body">
+          <span class="reason-number">REASON 02</span>
+          <h3>落ち着いて過ごせる<br>清潔なプライベート空間</h3>
+          <p>
+            周囲を気にせず、自分の身体と向き合える空間づくり。
+            清潔感と居心地の良さにこだわり、リラックスできる時間をご提供します。
+          </p>
+        </div>
+      </article>
+
+      <article class="reason-card">
+        <div class="reason-image">
+          <img src="sub3.png" alt="身体の状態を確認しながら行う施術">
+        </div>
+        <div class="reason-body">
+          <span class="reason-number">REASON 03</span>
+          <h3>状態に合わせた<br>オーダーメイドの施術</h3>
+          <p>
+            身体の状態やご希望に合わせて施術内容をご提案。
+            無理のない方法を大切にしながら、日常生活を快適に過ごすためのお手伝いをします。
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- メッセージ -->
+<section class="message-band">
+  <h2>身体が整うと、毎日が少し変わる。</h2>
+  <p>
+    あなたらしい毎日を、身体のケアから始めてみませんか。<br>
+    私たちは一人ひとりの健康に真摯に向き合います。
+  </p>
+</section>
+
+<!-- 施術の流れ -->
+<section class="section section-bg" id="flow">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Treatment Flow</span>
+      <h2>初めての方へ・施術の流れ</h2>
+      <p>ご来院から施術まで、安心してお過ごしいただけます。</p>
+    </div>
+
+    <div class="flow-list">
+
+      <div class="flow-item">
+        <div class="flow-number">01</div>
+        <div class="flow-content">
+          <small>STEP 01</small>
+          <h3>ご予約・ご来院</h3>
+          <p>
+            お電話またはWEBからご予約ください。
+            ご来院後、受付にてお名前をお伝えください。
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-number">02</div>
+        <div class="flow-content">
+          <small>STEP 02</small>
+          <h3>カウンセリング・状態確認</h3>
+          <p>
+            お悩みや生活習慣についてお伺いし、
+            お身体の状態を確認していきます。
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-number">03</div>
+        <div class="flow-content">
+          <small>STEP 03</small>
+          <h3>施術・身体のケア</h3>
+          <p>
+            お身体の状態やご希望に合わせた施術を行います。
+            気になることがあればいつでもご相談ください。
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-number">04</div>
+        <div class="flow-content">
+          <small>STEP 04</small>
+          <h3>施術後の説明・アドバイス</h3>
+          <p>
+            施術後の状態を確認し、日常生活で気をつけたいことや
+            セルフケアについてご案内します。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 料金 -->
+<section class="section" id="price">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Price Menu</span>
+      <h2>料金メニュー</h2>
+      <p>分かりやすい料金設定で、初めての方も安心。</p>
+    </div>
+
+    <div class="price-grid">
+
+      <div class="price-card featured">
+        <span class="price-tag">初めての方限定</span>
+        <h3>初回体験コース</h3>
+        <div class="price-old">通常 7,700円（税込）</div>
+        <div class="price-value">
+          4,980<span>円（税込）</span>
+        </div>
+        <p class="price-note">
+          カウンセリング・状態確認を含みます
+        </p>
+        <div class="price-divider"></div>
+        <ul class="price-detail">
+          <li>カウンセリング</li>
+          <li>身体の状態確認</li>
+          <li>個別施術</li>
+          <li>セルフケアのアドバイス</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <span class="price-tag">通常メニュー</span>
+        <h3>整体スタンダードコース</h3>
+        <div class="price-old">&nbsp;</div>
+        <div class="price-value">
+          6,600<span>円（税込）</span>
+        </div>
+        <p class="price-note">
+          お身体の状態に合わせた施術
+        </p>
+        <div class="price-divider"></div>
+        <ul class="price-detail">
+          <li>施術前の状態確認</li>
+          <li>個別施術</li>
+          <li>施術後の状態確認</li>
+          <li>日常生活のアドバイス</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="price-disclaimer">
+      ※掲載料金・割引内容は架空のサンプルです。実際の店舗情報・提供内容に合わせて変更してください。
+    </p>
+
+  </div>
+</section>
+
+<!-- アクセス・店舗情報 -->
+<section class="section section-bg" id="access">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Access & Information</span>
+      <h2>店舗情報・アクセス</h2>
+      <p>地域の皆さまに寄り添う、身近な整体院です。</p>
+    </div>
+
+    <div class="access-layout">
+
+      <div class="access-photo">
+        <img src="hero.png" alt="からだ整う整体院 晴の院内イメージ">
+      </div>
+
+      <div>
+
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th>院名</th>
+              <td>からだ整う整体院 晴</td>
+            </tr>
+            <tr>
+              <th>住所</th>
+              <td>広島県東広島市〇〇町〇〇番地</td>
+            </tr>
+            <tr>
+              <th>電話番号</th>
+              <td>082-000-0000</td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>
+                9:00〜19:00<br>
+                （最終受付 18:00）
+              </td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>日曜日・祝日</td>
+            </tr>
+            <tr>
+              <th>駐車場</th>
+              <td>あり（無料・店舗前）</td>
+            </tr>
+            <tr>
+              <th>お支払い</th>
+              <td>現金・各種キャッシュレス決済（サンプル）</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="access-note">
+          ご来院前にご予約いただくとスムーズにご案内できます。
+          初めての方もお気軽にお問い合わせください。
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 予約CTA -->
+<section class="final-cta" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="en">Reservation & Contact</span>
+      <h2>あなたの身体と、丁寧に向き合います。</h2>
+    </div>
+
+    <p>
+      身体のお悩みや施術についてのご相談もお気軽にどうぞ。<br>
+      初めての方も安心してご来院いただけるようサポートします。
+    </p>
+
+    <a href="tel:0820000000" class="cta-phone">
+      082-000-0000
+    </a>
+
+    <a href="mailto:info@example.com?subject=整体院晴への予約・お問い合わせ" class="btn-primary">
+      WEB予約・お問い合わせ →
+    </a>
+
+    <p style="font-size:11px; margin-top:18px;">
+      ※こちらは制作サンプルです。電話番号・メールアドレスは架空です。
+    </p>
+
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer>
+  <div class="footer-logo">からだ整う整体院 晴</div>
+  <p>SEITAIIN HARU</p>
+  <p>地域の皆さまの健やかな毎日をサポートします。</p>
+
+  <div class="footer-copy">
+    © 2026 からだ整う整体院 晴. All Rights Reserved.
+    <br>
+    Designed by NOVALIS WEB STUDIO
+  </div>
+</footer>
+
+</body>
+</html>
